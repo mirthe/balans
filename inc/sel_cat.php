@@ -16,4 +16,5 @@
         <?php endforeach; ?>
     </select>
     <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+    <button type="submit" name="categorie" value="" aria-label="Categoriefilter wissen"><i class="fa-solid fa-x"></i></button>
 </form>
