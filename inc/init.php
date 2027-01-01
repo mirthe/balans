@@ -11,7 +11,7 @@ $years = array_map(
     $yearFiles === false ? [] : $yearFiles
 );
 rsort($years, SORT_NUMERIC);
-$selectedYear = $_GET['jaar'] ?? ($years[0] ?? (string) $currentYear);
+$selectedYear = $_GET['jaar'] ?? (string) ($years[0] ?? $currentYear);
 if (
     !is_string($selectedYear)
     || preg_match('/^\d{4}$/', $selectedYear) !== 1
